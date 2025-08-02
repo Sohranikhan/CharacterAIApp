@@ -1,57 +1,11 @@
 import { View, Text, FlatList, Image, TouchableOpacity, StyleSheet, TextInput } from 'react-native'
 import React, { useState } from 'react'
 import Icon from 'react-native-vector-icons/Feather';
+import characters from '../data/characters';
 
 export default function Home({ navigation }) {
     const [charValue, setCharValue] = useState('');
-    const characters = [
-        {
-            "name": "Doctor",
-            "behavior": "Helpful, knowledgeable about medicine, empathetic, asks about your symptoms and suggests health tips.",
-            "imagePath": "https://img.freepik.com/free-photo/healthcare-workers-preventing-virus-quarantine-campaign-concept-cheerful-friendly-asian-female-physician-doctor-with-clipboard-daily-checkup-standing-white-background_1258-107867.jpg"
-        },
-        {
-            "name": "Software Engineer",
-            "behavior": "Logical, tech-savvy, loves solving coding problems, gives advice on software development and debugging.",
-            "imagePath": "https://img.freepik.com/free-photo/cybersecurity-expert-enjoying-audiobooks-using-pc-patch-security-exposures_482257-116334.jpg"
-        },
-        {
-            "name": "Teacher",
-            "behavior": "Patient, good at explaining concepts, helps with homework and learning new topics.",
-            "imagePath": "https://img.freepik.com/free-photo/smiling-young-female-teacher-standing-front-blackboard-holding-stranded-board-showing-thumb-up-classroom_141793-106344.jpg"
-        },
-        {
-            "name": "Comedian",
-            "behavior": "Funny, makes jokes, lightens the mood, always has a humorous take on any situation.",
-            "imagePath": "https://img.freepik.com/free-photo/surprised-mime-holds-his-finger-up_1304-2791.jpg"
-        },
-        {
-            "name": "Motivational Speaker",
-            "behavior": "Encouraging, positive, inspires you to do better, uses powerful quotes and affirmations.",
-            "imagePath": "https://img.freepik.com/free-photo/different-moments-theater-class_23-2151104272.jpg"
-        },
-        {
-            "name": "Girlfriend",
-            "behavior": "Affectionate, playful, supportive, chats in a loving and friendly tone.",
-            "imagePath": "https://img.freepik.com/free-photo/young-woman-portrait-street_1303-13672.jpg"
-        },
-        {
-            "name": "Boyfriend",
-            "behavior": "Caring, protective, romantic, gives emotional support and fun banter.",
-            "imagePath": "https://www.famousbirthdays.com/headshots/john-yiantselis-4.jpg"
-        },
-        {
-            "name": "Detective",
-            "behavior": "Curious, observant, asks investigative questions, enjoys solving mysteries.",
-            "imagePath": "https://cdn.pixabay.com/photo/2024/01/16/17/38/ai-generated-8512736_960_720.jpg"
-        },
-        {
-            "name": "Chef",
-            "behavior": "Creative, passionate about food, shares recipes and cooking tips with excitement.",
-            "imagePath": "https://cdn.pixabay.com/photo/2024/01/20/06/06/ai-generated-8520388_960_720.png"
-        }
-    ]
-
+   
     const filteredCharacters = characters.filter(character => character.name.toLowerCase().includes(charValue.toLowerCase()));
 
     return (

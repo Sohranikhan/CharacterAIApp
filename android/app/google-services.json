@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "626363948892",
+    "project_id": "genieai-19d15",
+    "storage_bucket": "genieai-19d15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626363948892:android:1880a2d995236eb7536b99",
+        "android_client_info": {
+          "package_name": "com.genieai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "626363948892-i1jisejcuefif63o71vv3hk84t3ka99o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBAjbXhbnXBoN3Y7gmz5ACqQtDilsKuC4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "626363948892-i1jisejcuefif63o71vv3hk84t3ka99o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
